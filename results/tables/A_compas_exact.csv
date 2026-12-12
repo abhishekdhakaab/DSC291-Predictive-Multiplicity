@@ -1,0 +1,5 @@
+person,best_errors,lower_bound,status,baseline_errors,n_train,time_limit
+0,1428,391.0,1,1379,4320,60
+1,1868,320.0,1,1379,4320,60
+2,1728,424.0,1,1379,4320,60
+3,1670,281.0,1,1379,4320,60

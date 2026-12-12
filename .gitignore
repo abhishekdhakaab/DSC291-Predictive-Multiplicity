@@ -1,0 +1,7 @@
+data/
+results/raw/
+results/paper_inputs/
+__pycache__/
+.venv/
+.DS_Store
+*.pyc

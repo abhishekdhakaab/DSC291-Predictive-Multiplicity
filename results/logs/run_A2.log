@@ -1,0 +1,74 @@
+  [adult s0] S2 done 8s
+  [adult s0] S3 done 14s
+  [adult s0] S4 done 32s
+  [adult s0] S5 done 423s
+A adult s0 423s
+  [adult s1] S2 done 7s
+  [adult s1] S3 done 13s
+  [adult s1] S4 done 31s
+  [adult s1] S5 done 423s
+A adult s1 423s
+  [adult s2] S2 done 9s
+  [adult s2] S3 done 14s
+  [adult s2] S4 done 27s
+  [adult s2] S5 done 701s
+A adult s2 702s
+  [adult s3] S2 done 10s
+  [adult s3] S3 done 16s
+  [adult s3] S4 done 36s
+  [adult s3] S5 done 471s
+A adult s3 471s
+  [adult s4] S2 done 11s
+  [adult s4] S3 done 16s
+  [adult s4] S4 done 31s
+  [adult s4] S5 done 726s
+A adult s4 726s
+  exact german person 0: best 100 (baseline 150) lb 2
+  exact german person 1: best 97 (baseline 150) lb 2
+  exact german person 2: best 98 (baseline 150) lb 2
+  exact german person 3: best 95 (baseline 150) lb 3
+  exact german person 4: best 96 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 5: best 96 (baseline 150) lb 2
+  exact german person 6: best 100 (baseline 150) lb 2
+  exact german person 7: best 89 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 8: best 92 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 9: best 98 (baseline 150) lb 3
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 10: best 96 (baseline 150) lb 2
+  exact german person 11: best 99 (baseline 150) lb 3
+  exact german person 12: best 94 (baseline 150) lb 3
+  exact german person 13: best 97 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 14: best 98 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 15: best 97 (baseline 150) lb 3
+  exact german person 16: best 96 (baseline 150) lb 2
+  exact german person 17: best 98 (baseline 150) lb 2
+  exact german person 18: best 102 (baseline 150) lb 3
+  exact german person 19: best 104 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 20: best 94 (baseline 150) lb 3
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 21: best 95 (baseline 150) lb 3
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 22: best 97 (baseline 150) lb 3
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 23: best 104 (baseline 150) lb 3
+  exact german person 24: best 98 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 25: best 95 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 26: best 100 (baseline 150) lb 2
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+  exact german person 27: best 96 (baseline 150) lb 2
+  exact german person 28: best 97 (baseline 150) lb 3
+  exact german person 29: best 95 (baseline 150) lb 2

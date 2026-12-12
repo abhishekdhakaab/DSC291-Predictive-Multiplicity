@@ -1,0 +1,22 @@
+A compas s0 11s
+A compas s1 11s
+A compas s2 8s
+A compas s3 9s
+A compas s4 10s
+A german s0 4s
+A german s1 3s
+A german s2 3s
+A german s3 3s
+A german s4 3s
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 1 leaked file objects to clean up at shutdown: {'<tmp> 11}
+  warnings.warn(
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 16 leaked semlock objects to clean up at shutdown: {'/loky-33013-lh2906ko': 1, '/loky-33013-hr1k9855': 1, '/loky-33013-cip37twy': 1, '/loky-33013-cv26g3ia': 1, '/loky-33013-7pixvc5_': 1, '/loky-33013-mbqrhscc': 1, '/loky-33013-3pqyyiqj': 1, '/loky-33013-17proxdx': 1, '/loky-33013-5x8r2bmg': 1, '/loky-33013-10cneulx': 1, '/loky-33013-fvffie3c': 1, '/loky-33013-8rirnkue': 1, '/loky-33013-yk5xvrvo': 1, '/loky-33013-ag926bq5': 1, '/loky-33013-tb1p32s1': 1, '/loky-33013-r4gtccpr': 1}
+  warnings.warn(
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 4 leaked folder objects to clean up at shutdown: {'<tmp> 1, '<tmp> 1, '<tmp> 1, '<tmp> 1}
+  warnings.warn(
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: <tmp> FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: <tmp> FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))
+<project>/.venv/lib/python3.13/site-packages/joblib/externals/loky/backend/resource_tracker.py:468: UserWarning: resource_tracker: <tmp> FileNotFoundError(2, 'No such file or directory')
+  warnings.warn('resource_tracker: %s: %r' % (name, e))

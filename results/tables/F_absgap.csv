@@ -1,0 +1,11 @@
+noise,dataset,a,coef_raw,coef_geo,coef_full,cem_gap
+sym00,adult,Black,1.94,0.5,0.1,0.45
+sym00,adult,Female,2.22,1.13,0.42,0.24
+sym00,compas,African-American,2.82,0.61,0.61,0.4
+sym00,german,female,7.22,3.35,3.75,4.22
+sym00,synthetic,B,1.61,0.44,0.44,0.61
+sym20,adult,Black,2.73,0.96,0.24,0.65
+sym20,adult,Female,3.51,1.71,0.64,0.41
+sym20,compas,African-American,3.32,0.89,0.81,0.66
+sym20,german,female,6.98,4.81,2.62,6.06
+sym20,synthetic,B,2.11,0.46,0.47,1.0

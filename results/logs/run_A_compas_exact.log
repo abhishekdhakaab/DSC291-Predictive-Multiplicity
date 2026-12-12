@@ -1,0 +1,9 @@
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+{'person': 0, 'best_errors': 1428, 'lower_bound': 391.0, 'status': 1, 'baseline_errors': 1379, 'n_train': 4320, 'time_limit': 60}
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+{'person': 1, 'best_errors': 1868, 'lower_bound': 320.0, 'status': 1, 'baseline_errors': 1379, 'n_train': 4320, 'time_limit': 60}
+{'person': 2, 'best_errors': 1728, 'lower_bound': 424.0, 'status': 1, 'baseline_errors': 1379, 'n_train': 4320, 'time_limit': 60}
+HighsMipSolverData::transformNewIntegerFeasibleSolution tmpSolver.run();
+{'person': 3, 'best_errors': 1670, 'lower_bound': 281.0, 'status': 1, 'baseline_errors': 1379, 'n_train': 4320, 'time_limit': 60}
+wrote <project>/code/../results/tables/A_compas_exact.csv

@@ -1,0 +1,11 @@
+noise,dataset,a,direction_ok
+sym00,adult,Black,1.0
+sym00,adult,Female,1.0
+sym00,compas,African-American,1.0
+sym00,german,female,1.0
+sym00,synthetic,B,0.16666666666666666
+sym20,adult,Black,1.0
+sym20,adult,Female,1.0
+sym20,compas,African-American,1.0
+sym20,german,female,1.0
+sym20,synthetic,B,0.0

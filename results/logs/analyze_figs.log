@@ -1,0 +1,341 @@
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:553: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  beta = sm.OLS(per.amb8.values, Mg.join(per.grp)).fit().params
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+<project>/codebase/code/analyze.py:542: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  r = sm.OLS(per.amb8.values, M).fit(cov_type="HC1")
+Lemma 1 max mean abs deviation: 0.03740105620915034
+done E
+done F
+done G
+done A

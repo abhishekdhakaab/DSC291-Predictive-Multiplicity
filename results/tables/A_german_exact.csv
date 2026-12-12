@@ -1,0 +1,2 @@
+n_people,baseline_errors,n_train,median_best,max_best,min_best,share_below_baseline,median_lower_bound
+30,150,700,97.0,104.0,89.0,1.0,2.0
