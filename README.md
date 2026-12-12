@@ -1,10 +1,3 @@
-# Where Does Predictive Multiplicity Come From?
-
-This project extends Marx, Calmon & Ustun (ICML 2020), *Predictive Multiplicity in Classification*. It asks what causes equally accurate models to give the same person different predictions: label noise, data, model class or training randomness. It also asks who bears this disagreement, and which fixes help.
-
-- **Paper (ICML 2024 format):** the LaTeX sources and compiled `main.pdf` are in the separate `paper/` folder of the submission.
-- **Code:** `code/`
-- **Results:** `results/tables/*.csv`, `results/figures/*.pdf`, `results/logs/`. The raw per-model predictions (about 270 MB) are not in the repository; `code/run_all.sh` regenerates them.
 
 ## Course project option
 
