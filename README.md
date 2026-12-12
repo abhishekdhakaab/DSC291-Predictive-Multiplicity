@@ -15,7 +15,7 @@ brew install tectonic          # optional: only needed to rebuild the paper PDF
 code/run_all.sh                # download data, run all experiments, rebuild tables and figures
 ```
 
-The full run takes about 1.5–2 hours on a 10-core laptop CPU, and no GPU is needed. Every script skips cells whose results already exist, so an interrupted run resumes where it stopped. The numbers and LaTeX tables for the paper are written to `results/paper_inputs/`. If the paper folder sits next to this one (`../paper`), `run_all.sh` also copies them there and rebuilds the PDF.
+
 
 ## Code map
 
