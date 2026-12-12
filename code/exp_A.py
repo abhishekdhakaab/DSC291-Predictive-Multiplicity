@@ -11,7 +11,9 @@ Samplers (Sec. 8 of the plan):
   S5  targeted flip   : for each test person, add them with the opposite label at
                         weight w and refit; keep the model if it flips them and
                         stays within eps (a per-person search, closest to the definition)
-  (S1 seeds is omitted: logistic regression is convex, all seeds give one model.)
+  (A seeds sampler is omitted: logistic regression is convex, all seeds give one model.)
+  NOTE: the paper numbers these four samplers S1-S4. The names S2-S5 above, and the
+  S2..S5 keys in the saved files and CSV columns, are the paper's S1..S4.
 Plus a small exact-solver side check on German Credit (exact.py).
 """
 import os

@@ -250,7 +250,7 @@ for (ds, a), g in f0.groupby(["dataset", "a"], sort=False):
                 f"{sg(100 * g.coef_raw.mean())} & {sg(100 * g.coef_geo.mean())} & {sg(100 * g.coef_full.mean())} & "
                 f"{sg(100 * g.cem_gap.mean())} & {g.margin_a.mean():.2f}/{g.margin_b.mean():.2f} \\\\")
 tabF = r"""\begin{table}[t]
-\caption{Group gap in matched ambiguity (points, group minus reference, mean over 6 classes, \TolS, $\eta=0$): raw; controlling for geometry; also controlling for all features; matched within margin$\times$density deciles. Last column: mean margin of each group. Each person's outcome is averaged over the splits in which they were a test case, so raw gaps differ slightly from the per-split means.}
+\caption{Group gap in matched ambiguity (points, group minus reference, mean over 6 model types, \TolS, $\eta=0$): raw; controlling for geometry; also controlling for all features; matched within margin$\times$density deciles. Last column: mean margin of each group. Each person's outcome is averaged over the splits in which they were a test case, so raw gaps differ slightly from the per-split means.}
 \label{tab:F}
 \centering\scriptsize\setlength{\tabcolsep}{2.5pt}
 \resizebox{\columnwidth}{!}{%
@@ -276,12 +276,12 @@ if os.path.exists(os.path.join(TAB, "A_summary.csv")):
         if ds != "adult":
             rows.append(r"\midrule")
     tabA = r"""\begin{table}[t]
-\caption{Ambiguity (\%) of the same linear level set found by each sampler ($\eta=0$, training-error definition, mean of 5 splits). Last column: share of the union recovered by retraining (S2$\cup$S3).}
+\caption{Ambiguity (\%) of the same linear level set found by each sampler ($\eta=0$, training-error definition, mean of 5 splits). Last column: share of the union recovered by retraining (S1$\cup$S2).}
 \label{tab:A}
 \centering\scriptsize\setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrrrrr}
 \toprule
-Data & $\eps$ & S2 & S3 & S4 & S5 & Union & Rec. \\
+Data & $\eps$ & S1 & S2 & S3 & S4 & Union & Rec. \\
 \midrule
 """ + "\n".join(rows) + r"""
 \bottomrule

@@ -773,8 +773,8 @@ def analyze_A():
     fig, axes = plt.subplots(1, 3, figsize=(3.4, 2.1), sharey=True)
     for ax, nm in zip(axes, ("compas", "german", "adult")):
         g = df[df.dataset == nm].groupby("eps").mean(numeric_only=True)
-        for c, lab in (("S2", "Hyperparam. (S2)"), ("S3", "Bootstrap (S3)"), ("S4", "Weight walk (S4)"),
-                       ("S5", "Flip retrain (S5)"), ("union", "Union")):
+        for c, lab in (("S2", "Hyperparam. (S1)"), ("S3", "Bootstrap (S2)"), ("S4", "Weight walk (S3)"),
+                       ("S5", "Flip retrain (S4)"), ("union", "Union")):
             ax.plot(100 * g.index, 100 * g[c], marker="o", ms=3, label=lab, lw=2 if c == "union" else 1)
         ax.set_title(DS_LABEL[nm], fontsize=7.5); ax.set_xlabel("$\\epsilon$ (%)"); ax.grid(alpha=.3)
         ax.tick_params(labelsize=6.5)
