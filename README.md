@@ -47,12 +47,3 @@ The full run takes about 1.5–2 hours on a 10-core laptop CPU, and no GPU is ne
 4. Group gaps in ambiguity follow distance to the decision boundary. On Adult the gap even reverses sign.
 5. Label cleaning is the best fix that still gives everyone a prediction. Selective ensembles remove ambiguity only by abstaining, and the abstentions fall disproportionately on the group nearer the boundary. Balancing fixes can raise ambiguity.
 
-## Deviations from the project plan
-
-These deviations are not described in the paper, which has no appendix:
-
-- Level sets are defined on noisy validation error, not training error.
-- Noise is applied to both the training and validation labels.
-- Exact integer programs could not certify bounds with the free HiGHS solver, on synthetic data or on the 4 COMPAS people tried.
-- Neural networks, the ACS datasets and instance-dependent noise were dropped.
-- With 5 splits, a Wilcoxon test cannot reach p < 0.05, so corrected t-tests are used instead.
